@@ -122,6 +122,11 @@ $(document).ready(function() {
     type: 'image',
     image: {
       titleSrc: 'title'
+    },
+    callbacks: {
+      elementParse: function(item) {
+        item.src = item.el.attr('data-mfp-src');
+      }
     }
   });
 
