@@ -688,7 +688,8 @@ footer.footer {
   footer.footer p {
     font-size: 22px; }
   footer.footer .footer-contact-details {
-    margin: 75px 0; }
+    margin: 75px 0;
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8); }
   footer.footer .footer-social {
     margin-bottom: 75px; }
   footer.footer .copyright {
