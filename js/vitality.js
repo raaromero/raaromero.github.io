@@ -3,11 +3,6 @@
  * Copyright 2013-2017 Start Bootstrap
  * Purchase a license to use this theme at (https://wrapbootstrap.com)
  */
-/*!
- * Vitality v2.0.0 (http://themes.startbootstrap.com/vitality-v2.0.0)
- * Copyright 2013-2017 Start Bootstrap
- * Purchase a license to use this theme at (https://wrapbootstrap.com)
- */
 
 // Load WOW.js on non-touch devices
 var isPhoneDevice = "ontouchstart" in document.documentElement;
@@ -122,20 +117,12 @@ $(document).ready(function() {
     }
   });
 
-  // Magnific Popup Settings
+  // Magnific Popup Settings for portfolio grid
   $('.mix').magnificPopup({
     type: 'image',
     image: {
       titleSrc: 'title'
     }
-  });
-
-  // Vide - Video Background Settings
-  $('header.video').vide({
-    mp4: "mp4/camera.mp4",
-    poster: "img/agency/backgrounds/bg-mobile-fallback.jpg"
-  }, {
-    posterType: 'jpg'
   });
 
 })(jQuery); // End of use strict
