@@ -668,6 +668,7 @@ form .row:first-child .floating-label-form-group {
   border-top: 1px solid #e1e1e1; }
 
 footer.footer {
+  position: relative;
   padding: 50px 0 20px;
   color: rgba(255, 255, 255, 0.7);
   -webkit-background-size: cover;
@@ -675,6 +676,15 @@ footer.footer {
   -o-background-size: cover;
   background-size: cover;
   background-attachment: scroll; }
+footer.footer::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.4);
+  pointer-events: none; }
+footer.footer .container {
+  position: relative;
+  z-index: 1; }
   @media (min-width: 1024px) {
     footer.footer {
       background-attachment: fixed; } }
@@ -688,8 +698,7 @@ footer.footer {
   footer.footer p {
     font-size: 22px; }
   footer.footer .footer-contact-details {
-    margin: 75px 0;
-    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.8); }
+    margin: 75px 0; }
   footer.footer .footer-social {
     margin-bottom: 75px; }
   footer.footer .copyright {
